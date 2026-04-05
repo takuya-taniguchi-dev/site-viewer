@@ -1,0 +1,26 @@
+# Site Viewer Configuration
+# Customize this file to configure your personal site viewer.
+
+# The URL to load when the app starts
+url: "https://example.com"
+
+# Custom User-Agent string (optional, leave empty to use default)
+# user_agent: ""
+
+# JavaScript to inject when the page starts loading (before DOM is ready)
+# inject_js_start: |
+#   console.log("Page is starting to load");
+
+# JavaScript to inject after the page finishes loading
+# inject_js_end: |
+#   console.log("Page finished loading");
+
+# CSS to inject into the page
+# inject_css: |
+#   .unwanted-element {
+#     display: none !important;
+#   }
+
+# URL patterns to block (list of prefixes)
+# block_urls:
+#   - "https://ads.example.com"
