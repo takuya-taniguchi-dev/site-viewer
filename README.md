@@ -82,6 +82,10 @@ flutter run --release
 - iOS 16+
 - Xcode 26+
 
+## Security Notice
+
+This app allows loading arbitrary URLs and injecting custom JavaScript/CSS into web pages. Use responsibly and at your own risk. Do not use this tool to violate any website's terms of service.
+
 ## License
 
 MIT

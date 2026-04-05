@@ -54,7 +54,12 @@ class InjectionService {
     final escaped = s
         .replaceAll('\\', '\\\\')
         .replaceAll("'", "\\'")
-        .replaceAll('\n', '\\n');
+        .replaceAll('`', '\\`')
+        .replaceAll('\$', '\\\$')
+        .replaceAll('\r', '\\r')
+        .replaceAll('\n', '\\n')
+        .replaceAll('\u2028', '\\u2028')
+        .replaceAll('\u2029', '\\u2029');
     return "'$escaped'";
   }
 }
