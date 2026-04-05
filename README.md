@@ -1,6 +1,6 @@
 # Site Viewer
 
-A configurable WebView browser for iOS built with Flutter. Customize any website's appearance by injecting your own JavaScript and CSS through a simple YAML configuration file.
+A configurable WebView browser for iOS and Android built with Flutter. Customize any website's appearance by injecting your own JavaScript and CSS through a simple YAML configuration file.
 
 ## Features
 
@@ -51,7 +51,7 @@ block_urls:
 ### 3. Run
 
 ```bash
-# iOS Simulator
+# iOS Simulator / Android Emulator
 flutter run
 
 # Physical device (release mode)
@@ -79,8 +79,8 @@ flutter run --release
 ## Requirements
 
 - Flutter 3.41+
-- iOS 16+
-- Xcode 26+
+- iOS 16+ / Android 5.0+ (API 21+)
+- Xcode 26+ (iOS) / Android Studio (Android)
 
 ## Security Notice
 
